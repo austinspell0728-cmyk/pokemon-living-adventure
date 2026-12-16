@@ -1,0 +1,249 @@
+[
+  {
+    "id": "eevee",
+    "name": "Eevee",
+    "type": [
+      "Normal"
+    ],
+    "base": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 50,
+      "spAttack": 45,
+      "spDefense": 65,
+      "speed": 55
+    },
+    "moves": [
+      "Tackle",
+      "Quick Attack",
+      "Tail Whip",
+      "Swift"
+    ],
+    "evolutions": [
+      "Vaporeon",
+      "Jolteon",
+      "Flareon",
+      "Espeon",
+      "Umbreon",
+      "Leafeon",
+      "Glaceon",
+      "Sylveon"
+    ]
+  },
+  {
+    "id": "pikachu",
+    "name": "Pikachu",
+    "type": [
+      "Electric"
+    ],
+    "base": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 40,
+      "spAttack": 50,
+      "spDefense": 50,
+      "speed": 90
+    },
+    "moves": [
+      "Thunder Shock",
+      "Quick Attack",
+      "Tail Whip",
+      "Electro Ball"
+    ],
+    "evolutions": [
+      "Raichu"
+    ]
+  },
+  {
+    "id": "bulbasaur",
+    "name": "Bulbasaur",
+    "type": [
+      "Grass",
+      "Poison"
+    ],
+    "base": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 49,
+      "spAttack": 65,
+      "spDefense": 65,
+      "speed": 45
+    },
+    "moves": [
+      "Tackle",
+      "Vine Whip",
+      "Growl",
+      "Razor Leaf"
+    ],
+    "evolutions": [
+      "Ivysaur"
+    ]
+  },
+  {
+    "id": "charmander",
+    "name": "Charmander",
+    "type": [
+      "Fire"
+    ],
+    "base": {
+      "hp": 39,
+      "attack": 52,
+      "defense": 43,
+      "spAttack": 60,
+      "spDefense": 50,
+      "speed": 65
+    },
+    "moves": [
+      "Scratch",
+      "Ember",
+      "Growl",
+      "Quick Attack"
+    ],
+    "evolutions": [
+      "Charmeleon"
+    ]
+  },
+  {
+    "id": "squirtle",
+    "name": "Squirtle",
+    "type": [
+      "Water"
+    ],
+    "base": {
+      "hp": 44,
+      "attack": 48,
+      "defense": 65,
+      "spAttack": 50,
+      "spDefense": 64,
+      "speed": 43
+    },
+    "moves": [
+      "Tackle",
+      "Water Gun",
+      "Tail Whip",
+      "Bubble"
+    ],
+    "evolutions": [
+      "Wartortle"
+    ]
+  },
+  {
+    "id": "dratini",
+    "name": "Dratini",
+    "type": [
+      "Dragon"
+    ],
+    "base": {
+      "hp": 41,
+      "attack": 64,
+      "defense": 45,
+      "spAttack": 50,
+      "spDefense": 50,
+      "speed": 50
+    },
+    "moves": [
+      "Wrap",
+      "Twister",
+      "Thunder Wave",
+      "Dragon Breath"
+    ],
+    "evolutions": [
+      "Dragonair"
+    ]
+  },
+  {
+    "id": "sandshrew",
+    "name": "Sandshrew",
+    "type": [
+      "Ground"
+    ],
+    "base": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 85,
+      "spAttack": 20,
+      "spDefense": 30,
+      "speed": 40
+    },
+    "moves": [
+      "Scratch",
+      "Sand Attack",
+      "Swift",
+      "Dig"
+    ],
+    "evolutions": [
+      "Sandslash"
+    ]
+  },
+  {
+    "id": "shroomish",
+    "name": "Shroomish",
+    "type": [
+      "Grass"
+    ],
+    "base": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 60,
+      "spAttack": 40,
+      "spDefense": 60,
+      "speed": 35
+    },
+    "moves": [
+      "Absorb",
+      "Tackle",
+      "Stun Spore",
+      "Mega Drain"
+    ],
+    "evolutions": [
+      "Breloom"
+    ]
+  },
+  {
+    "id": "skrelp",
+    "name": "Skrelp",
+    "type": [
+      "Poison",
+      "Water"
+    ],
+    "base": {
+      "hp": 50,
+      "attack": 60,
+      "defense": 60,
+      "spAttack": 60,
+      "spDefense": 60,
+      "speed": 30
+    },
+    "moves": [
+      "Water Gun",
+      "Acid",
+      "Tackle",
+      "Bubble"
+    ],
+    "evolutions": [
+      "Dragalge"
+    ]
+  },
+  {
+    "id": "magikarp",
+    "name": "Magikarp",
+    "type": [
+      "Water"
+    ],
+    "base": {
+      "hp": 20,
+      "attack": 10,
+      "defense": 55,
+      "spAttack": 15,
+      "spDefense": 20,
+      "speed": 80
+    },
+    "moves": [
+      "Splash",
+      "Tackle"
+    ],
+    "evolutions": [
+      "Gyarados"
+    ]
+  }
+]
