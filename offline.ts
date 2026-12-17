@@ -1,5 +1,5 @@
-import species from "../data/species.json";
-import type { GameState, Pokemon } from "../server/types";
+import species from "./species.json";
+import type { GameState, Pokemon } from "./types";
 
 const SAVE_KEY = "living-adventure-save-v1";
 const uid = () => crypto.randomUUID();
