@@ -14,7 +14,9 @@
     "jsx": "react-jsx",
     "strict": true,
     "noUnusedLocals": true,
-    "noUnusedParameters": true
+    "noUnusedParameters": true,
+    "types": ["vite/client"]
   },
-  "include": ["src", "server"]
+  "include": ["main.tsx", "App.tsx", "offline.ts", "types.ts", "vite-env.d.ts"],
+  "exclude": ["node_modules", "dist"]
 }
