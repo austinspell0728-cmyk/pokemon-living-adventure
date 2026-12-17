@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import type { GameState } from "../../server/types";
-import { offlineApi } from "../offline";
+import type { GameState } from "./types";
+import { offlineApi } from "./offline";
 
 const api=async(path:string,body?:unknown)=>offlineApi(path,body);
 const starterEmoji:Record<string,string>={eevee:"🦊",pikachu:"⚡",bulbasaur:"🌱",charmander:"🔥",squirtle:"💧"};
